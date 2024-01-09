@@ -1,3 +1,10 @@
+import Link from 'next/link';
+
 export default function Client() {
-  return <h1>Client страница</h1>;
+  return (
+    <div>
+      <h1>Client страница</h1>
+      <Link href="/">Home</Link>
+    </div>
+  );
 }
