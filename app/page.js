@@ -17,7 +17,7 @@ export default async function Home() {
         <div key={item.id} className="post">
           <h2>{item.title}</h2>
           <p>{item.body}</p>
-          <Link href={`/post/` + item.id}>Детальнее</Link>
+          <Link href={`/post/${item.id}`}>Детальнее</Link>
         </div>
       ))}
       <div>
